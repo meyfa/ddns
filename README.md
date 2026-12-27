@@ -39,7 +39,7 @@ Limitations:
 
 Make sure you have:
 
-* Node.js 20 or later and npm installed
+* Node.js 26 or later and npm installed
 * A Cloudflare account with a DNS zone
 
 Follow the [Workers Get Started guide](https://developers.cloudflare.com/workers/get-started/dashboard/) to create a
