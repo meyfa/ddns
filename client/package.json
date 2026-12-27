@@ -8,10 +8,9 @@
     "lint": "tsc --noEmit"
   },
   "engines": {
-    "node": ">=20",
-    "npm": ">=9"
+    "node": ">=26.14.0"
   },
   "devDependencies": {
-    "@types/node": "24.19.4"
+    "@types/node": "26.6.12"
   }
 }
